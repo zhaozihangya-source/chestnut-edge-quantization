@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+# build artifacts (regenerate with the script)
+models/
+*.onnx
+*.pt
+.DS_Store
