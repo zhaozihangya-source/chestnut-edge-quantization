@@ -1,5 +1,13 @@
 # Chestnut Edge Quantization — INT8 量化与边缘部署基准
 
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-Runtime-005CED?logo=onnx&logoColor=white)
+![YOLO11](https://img.shields.io/badge/YOLO11-Ultralytics-00B8D9)
+![INT8](https://img.shields.io/badge/Quantization-INT8-EE4C2C)
+![License](https://img.shields.io/badge/License-MIT-3DA639)
+
+> **TL;DR** — 自训 YOLO 检测模型 INT8 量化，体积 **↓3.5×**（11.6→3.3MB）；并诚实基准 + 分析卷积量化在 CPU/边缘上的真实权衡。
+
 > Quantize a self-trained **YOLO11-seg chestnut detector** to **INT8** for edge
 > deployment, then benchmark size & CPU latency FP32 vs INT8 — and honestly
 > analyze where dynamic quantization helps and where it doesn't.
