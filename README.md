@@ -33,6 +33,19 @@ Model: YOLO11n-seg (2.83M params), input 640×640, ONNX Runtime CPU.
 | **Model size** | 11.58 MB | **3.33 MB** | **3.48× smaller** |
 | CPU latency | 46.4 ms | 127.3 ms | 0.36× (slower) |
 
+## Benchmark matrix / 基准矩阵
+
+| Hardware / runtime | Format | Model size | Latency | Status |
+|---|---|---:|---:|---|
+| Mac CPU / ONNX Runtime | ONNX FP32 | 11.58 MB | 46.4 ms | measured |
+| Mac CPU / ONNX Runtime | ONNX INT8 dynamic | 3.33 MB | 127.3 ms | measured |
+| Apple Silicon / CoreML | CoreML FP16 / INT8 | TBD | TBD | planned |
+| Jetson / TensorRT | TensorRT FP16 / INT8 | TBD | TBD | planned |
+| RK3588 / NPU | RKNN / INT8 | TBD | TBD | planned |
+
+Detailed benchmark protocol, caveats, and edge-deployment roadmap are tracked in
+[`docs/benchmark_notes.md`](docs/benchmark_notes.md).
+
 ## Analysis / 关键分析（这才是重点）
 
 - ✅ **Size / memory win is real:** INT8 weight quantization shrinks the model **3.5×**
